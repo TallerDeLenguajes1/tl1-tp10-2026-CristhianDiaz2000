@@ -1,0 +1,14 @@
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\Tareas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\Tareas.AssemblyInfoInputs.cache
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\Tareas.AssemblyInfo.cs
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\Tareas.csproj.CoreCompileInputs.cache
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\bin\Debug\net8.0\Tareas.exe
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\bin\Debug\net8.0\Tareas.deps.json
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\bin\Debug\net8.0\Tareas.runtimeconfig.json
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\bin\Debug\net8.0\Tareas.dll
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\bin\Debug\net8.0\Tareas.pdb
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\Tareas.dll
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\refint\Tareas.dll
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\Tareas.pdb
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\Tareas.genruntimeconfig.cache
+C:\Nueva carpeta\tl1-tp10-2026-CristhianDiaz2000\Tareas\obj\Debug\net8.0\ref\Tareas.dll
